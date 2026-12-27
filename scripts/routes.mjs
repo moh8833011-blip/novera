@@ -1,0 +1,21 @@
+// كل مسارات الموقع في مكان واحد: بيستخدمها الـ prerender وsitemap.
+export const routes = [
+  { path: '/', priority: '1.0', changefreq: 'monthly' },
+  { path: '/services', priority: '0.9', changefreq: 'monthly' },
+  { path: '/services/web-development', priority: '0.8', changefreq: 'monthly' },
+  { path: '/services/ux-ui', priority: '0.8', changefreq: 'monthly' },
+  { path: '/work', priority: '0.9', changefreq: 'monthly' },
+  { path: '/work/meridian', priority: '0.7', changefreq: 'yearly' },
+  { path: '/work/nile-restaurant', priority: '0.7', changefreq: 'yearly' },
+  { path: '/work/zagazig-gym', priority: '0.7', changefreq: 'yearly' },
+  { path: '/work/shifa-clinic', priority: '0.7', changefreq: 'yearly' },
+  { path: '/work/layla-store', priority: '0.7', changefreq: 'yearly' },
+  { path: '/work/coach-ahmed', priority: '0.7', changefreq: 'yearly' },
+  { path: '/about', priority: '0.7', changefreq: 'yearly' },
+  { path: '/faq', priority: '0.8', changefreq: 'monthly' },
+  { path: '/blog', priority: '0.8', changefreq: 'weekly' },
+  { path: '/blog/do-i-need-a-website', priority: '0.6', changefreq: 'yearly' },
+  { path: '/blog/whatsapp-orders', priority: '0.6', changefreq: 'yearly' },
+  { path: '/blog/choosing-a-domain', priority: '0.6', changefreq: 'yearly' },
+  { path: '/contact', priority: '0.9', changefreq: 'yearly' },
+]

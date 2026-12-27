@@ -1,0 +1,201 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>كوتش أحمد | حجز تمرين شخصي</title>
+<meta name="description" content="كوتش أحمد: تمرين شخصي وبرنامج تغذية. اختار اليوم والساعة، وابعت الحجز على واتساب برسالة جاهزة." />
+<meta name="robots" content="noindex, follow" />
+<link rel="icon" href="../../favicon.svg" type="image/svg+xml" />
+<style>
+  :root{--ink:#14171a;--bg:#f5f5f2;--lime:#b7d94a;--coal:#22282c;--line:rgba(20,23,26,.14)}
+  *{box-sizing:border-box}
+  body{margin:0;background:var(--bg);color:var(--ink);font-family:"Segoe UI",Tahoma,system-ui,sans-serif;line-height:1.72}
+  a{color:inherit}
+  .wrap{max-width:1000px;margin:0 auto;padding:0 22px}
+  .demo-badge{position:fixed;top:14px;right:14px;z-index:9;background:#0B1B33;color:#FFFFFF;font-size:.78rem;padding:7px 13px;border-radius:999px;opacity:.92}
+  header.hero{padding:92px 0 64px;background:var(--coal);color:#f5f5f2}
+  .eyebrow{font-size:.8rem;letter-spacing:.16em;color:var(--lime);margin:0 0 14px}
+  h1{font-size:clamp(2.1rem,6vw,3.4rem);line-height:1.12;margin:0 0 18px;font-weight:800}
+  h1 span{color:var(--lime)}
+  .lead{font-size:1.05rem;max-width:46ch;margin:0 0 26px;color:#c9cfd2}
+  .cta{display:inline-flex;align-items:center;gap:9px;background:var(--lime);color:#14171a;text-decoration:none;padding:13px 24px;border-radius:8px;font-weight:800}
+  .cta.alt{background:transparent;color:#f5f5f2;border:1.5px solid rgba(245,245,242,.4);margin-inline-end:10px}
+  .stats{display:flex;gap:30px;flex-wrap:wrap;margin:36px 0 0;padding:0;list-style:none;font-size:.9rem;color:#a9b1b6}
+  .stats b{display:block;font-size:1.5rem;color:var(--lime);font-variant-numeric:tabular-nums}
+  section{padding:58px 0}
+  h2{font-size:clamp(1.4rem,3.2vw,1.95rem);margin:0 0 10px}
+  .sub{color:#5d666c;margin:0 0 28px;font-size:.97rem}
+  .grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:18px}
+  .card{background:#fff;border:1px solid var(--line);border-radius:14px;padding:20px}
+  .card h3{margin:0 0 8px;font-size:1.04rem}
+  .card p{margin:0;color:#4c555b;font-size:.95rem}
+  .slots{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:12px;margin:0;padding:0;list-style:none}
+  .slots li{background:#fff;border:1px solid var(--line);border-radius:12px;padding:14px 16px;font-size:.94rem}
+  .slots b{display:block;font-size:.82rem;color:#6a7378;font-weight:600;margin-bottom:4px}
+  .box{background:#fff;border:1px solid var(--line);border-radius:16px;padding:22px}
+  label{display:block;font-size:.9rem;margin:0 0 6px;color:#3c454a}
+  input,select,textarea{width:100%;padding:11px 13px;border:1px solid var(--line);border-radius:10px;font:inherit;font-size:.95rem;background:#fdfdfc;color:var(--ink)}
+  .row{display:grid;grid-template-columns:1fr 1fr;gap:14px;margin-bottom:14px}
+  .field{margin-bottom:14px}
+  button.cta{border:0;cursor:pointer;font:inherit;font-weight:800;width:100%;justify-content:center;margin-top:6px}
+  .note{font-size:.87rem;color:#6a7378;margin-top:12px}
+  .quotes{display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:18px}
+  .quote{background:#fff;border:1px solid var(--line);border-radius:14px;padding:20px;font-size:.95rem;color:#3c454a}
+  .quote b{display:block;margin-top:12px;font-size:.86rem;color:#6a7378;font-weight:600}
+  footer{padding:30px 0 56px;border-top:1px solid var(--line);color:#6a7378;font-size:.9rem}
+  footer a{color:var(--ink)}
+  @media(max-width:640px){.row{grid-template-columns:1fr}}
+</style>
+<script>
+/* حماية النماذج التجريبية: مفيش أي زرار يفتح واتساب أو يتصل برقم حقيقي */
+(function () {
+  var MSG = 'ده نموذج تجريبي — الزرار شكله شغال بس مفيش أي رسالة بتتبعت. الموقع الحقيقي هو اللي بيتوصل بواتساب صاحب النشاط.';
+  var BAD = /wa\.me|whatsapp\.com|^tel:|^#demo/i;
+  function toast() {
+    var d = document.getElementById('demo-guard-toast');
+    if (!d) {
+      d = document.createElement('div');
+      d.id = 'demo-guard-toast';
+      d.setAttribute('dir', 'rtl');
+      d.style.cssText = 'position:fixed;inset-inline:12px;bottom:16px;margin:auto;max-width:460px;z-index:99999;background:#0b1b33;color:#fff;padding:14px 18px;border-radius:14px;font:600 15px/1.7 system-ui,sans-serif;text-align:center;box-shadow:0 12px 34px rgba(0,0,0,.3)';
+      document.body.appendChild(d);
+    }
+    d.textContent = MSG;
+    d.style.display = 'block';
+    clearTimeout(window.__demoGuardT);
+    window.__demoGuardT = setTimeout(function () { d.style.display = 'none'; }, 4600);
+  }
+  var realOpen = window.open;
+  window.open = function (u) {
+    if (u && BAD.test(String(u))) { toast(); return null; }
+    return realOpen.apply(window, arguments);
+  };
+  document.addEventListener('click', function (e) {
+    var a = e.target && e.target.closest ? e.target.closest('a[href]') : null;
+    if (!a) return;
+    var h = a.getAttribute('href') || '';
+    if (BAD.test(h)) { e.preventDefault(); e.stopPropagation(); toast(); }
+  }, true);
+  document.addEventListener('submit', function (e) { e.preventDefault(); toast(); }, true);
+  window.addEventListener('DOMContentLoaded', function () {
+    var bar = document.createElement('div');
+    bar.setAttribute('dir', 'rtl');
+    bar.style.cssText = 'position:sticky;top:0;z-index:9999;background:#0b1b33;color:#fff;font:600 13px/1.6 system-ui,sans-serif;padding:8px 14px;text-align:center';
+    bar.textContent = 'نموذج تجريبي من Novera — ده مثال لموقع ممكن نعمله، مش نشاط حقيقي.';
+    document.body.insertBefore(bar, document.body.firstChild);
+  });
+})();
+</script>
+</head>
+<body>
+<span class="demo-badge">نموذج تجريبي · Novera</span>
+
+<header class="hero">
+  <div class="wrap">
+    <p class="eyebrow">كوتش أحمد · القاهرة</p>
+    <h1>تمرين شخصي<br /><span>ببرنامج مكتوب</span></h1>
+    <p class="lead">جلسات فردية في الجيم أو أونلاين، وبرنامج تغذية بسيط مكتوب مش لستة ممنوعات. اختار اليوم والساعة، وابعت الحجز على واتساب برسالة جاهزة.</p>
+    <a class="cta alt" href="#book">احجز جلسة</a>
+    <a class="cta" href="#demo-wa?text=%D8%B9%D8%A7%D9%8A%D8%B2%20%D8%A3%D8%B9%D8%B1%D9%81%20%D8%AA%D9%81%D8%A7%D8%B5%D9%8A%D9%84%20%D8%A7%D9%84%D8%AA%D8%AF%D8%B1%D9%8A%D8%A8" target="_blank" rel="noopener">كلّم الكوتش</a>
+    <ul class="stats">
+      <li><b>٧</b>سنين تمرين</li>
+      <li><b>٤٠+</b>متدرب</li>
+      <li><b>٣</b>جلسات في اليوم كحد أقصى</li>
+    </ul>
+  </div>
+</header>
+
+<section>
+  <div class="wrap">
+    <h2>الجلسة فيها إيه</h2>
+    <p class="sub">مفيش جلسة من غير قياس وتقييم في الأول.</p>
+    <div class="grid">
+      <div class="card"><h3>تقييم أول جلسة</h3><p>قياس وزن ونسبة دهون، وتجربة حركة أساسية عشان نعرف نبدأ منين.</p></div>
+      <div class="card"><h3>برنامج مكتوب</h3><p>تمارين الأسبوع بالصور والعدد، وبتتحدث كل ٤ أسابيع حسب تقدمك.</p></div>
+      <div class="card"><h3>متابعة أسبوعية</h3><p>رسالة واحدة كل أسبوع فيها سؤالك عن الالتزام، وتعديل لو محتاج.</p></div>
+    </div>
+  </div>
+</section>
+
+<section style="background:#fff;border-top:1px solid var(--line);border-bottom:1px solid var(--line)" id="book">
+  <div class="wrap">
+    <h2>المواعيد المتاحة</h2>
+    <p class="sub">المواعيد دي للتوضيح كنموذج تجريبي. اختار واحد واملأ البيانات، وواتساب هيفتح برسالة فيها كل حاجة.</p>
+    <ul class="slots">
+      <li><b>السبت</b>٧:٠٠ ص — متاح</li>
+      <li><b>السبت</b>٦:٠٠ م — محجوز</li>
+      <li><b>الاثنين</b>٧:٠٠ ص — متاح</li>
+      <li><b>الثلاثاء</b>٨:٠٠ م — متاح</li>
+      <li><b>الخميس</b>٦:٣٠ ص — متاح</li>
+      <li><b>الجمعة</b>١٠:٠٠ ص — محجوز</li>
+    </ul>
+
+    <div class="box" style="margin-top:26px">
+      <h3 style="margin:0 0 14px;font-size:1.05rem">احجز جلستك</h3>
+      <form id="bookForm">
+        <div class="row">
+          <div><label for="name">الاسم</label><input id="name" name="name" required /></div>
+          <div><label for="phone">رقم الموبايل</label><input id="phone" name="phone" inputmode="tel" required /></div>
+        </div>
+        <div class="row">
+          <div>
+            <label for="slot">اليوم والساعة</label>
+            <select id="slot" name="slot">
+              <option>السبت — ٧:٠٠ ص</option>
+              <option>الاثنين — ٧:٠٠ ص</option>
+              <option>الثلاثاء — ٨:٠٠ م</option>
+              <option>الخميس — ٦:٣٠ ص</option>
+            </select>
+          </div>
+          <div>
+            <label for="goal">هدفك</label>
+            <select id="goal" name="goal">
+              <option>تخسيس</option>
+              <option>زيادة عضل</option>
+              <option>لياقة عامة</option>
+              <option>تأهيل بعد إصابة</option>
+            </select>
+          </div>
+        </div>
+        <div class="field">
+          <label for="note">حاجة تحب تقولها؟ (اختياري)</label>
+          <textarea id="note" name="note" rows="2"></textarea>
+        </div>
+        <button class="cta" type="submit">ابعت الحجز على واتساب</button>
+        <p class="note">الجلسة بتتأكد بعد رد الكوتش. لو محتاج تلغي، كلّم قبل ١٢ ساعة.</p>
+      </form>
+    </div>
+  </div>
+</section>
+
+<section>
+  <div class="wrap">
+    <h2>كلام المتدربين</h2>
+    <p class="sub">شهادات توضيحية للنموذج، مش متدربين حقيقيين.</p>
+    <div class="quotes">
+      <div class="quote">«أول مرة حد يقيس ويشرح قبل ما يقول اتمرن. البرنامج كان مكتوب على ورقة، مش كلام.»<b>— متدرب، ٣ شهور</b></div>
+      <div class="quote">«الفرق إن المتابعة كل أسبوع. لما غبت أسبوع، جاتلي رسالة بدل ما أسيب الموضوع.»<b>— متدربة، ٥ شهور</b></div>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <div class="wrap">موقع تجريبي من <a href="../../">Novera</a> — كوتش أحمد مش كوتش حقيقي، والمواعيد والشهادات للتوضيح بس.</div>
+</footer>
+
+<script>
+  document.getElementById('bookForm').addEventListener('submit', function (e) {
+    e.preventDefault()
+    var el = e.target.elements
+    var text = 'حجز جلسة تمرين شخصي%0A' +
+      'الاسم: ' + encodeURIComponent(el.name.value) + '%0A' +
+      'الموبايل: ' + encodeURIComponent(el.phone.value) + '%0A' +
+      'الموعد: ' + encodeURIComponent(el.slot.value) + '%0A' +
+      'الهدف: ' + encodeURIComponent(el.goal.value) +
+      (el.note.value ? '%0Aملاحظة: ' + encodeURIComponent(el.note.value) : '')
+    window.open('#demo-wa?text=' + text, '_blank')
+  })
+</script>
+</body>
+</html>

@@ -1,0 +1,156 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>عيادة الشفا لطب الأسنان | حجز موعد</title>
+<meta name="description" content="عيادة الشفا لطب الأسنان: حشو وعلاج عصب، تقويم، وتنظيف وتبييض. احجز موعدك على واتساب في دقيقة." />
+<meta name="robots" content="noindex, follow" />
+<link rel="icon" href="../../favicon.svg" type="image/svg+xml" />
+<style>
+  :root{--ink:#10222e;--bg:#f2f7f9;--blue:#1f6f8b;--line:rgba(16,34,46,.12)}
+  *{box-sizing:border-box}
+  body{margin:0;background:var(--bg);color:var(--ink);font-family:"Segoe UI",Tahoma,system-ui,sans-serif;line-height:1.75}
+  a{color:inherit}
+  .wrap{max-width:1040px;margin:0 auto;padding:0 22px}
+  .demo-badge{position:fixed;top:14px;right:14px;z-index:9;background:#0B1B33;color:#FFFFFF;font-size:.78rem;padding:7px 13px;border-radius:999px;opacity:.92}
+  header.hero{padding:92px 0 64px;background:linear-gradient(180deg,#ffffff,#e9f3f6)}
+  .eyebrow{font-size:.8rem;letter-spacing:.14em;color:var(--blue);margin:0 0 14px}
+  h1{font-size:clamp(2rem,5.6vw,3.3rem);line-height:1.2;margin:0 0 18px;font-weight:800}
+  h1 span{color:var(--blue)}
+  .lead{font-size:1.05rem;max-width:48ch;margin:0 0 26px;color:#3c4d57}
+  .cta{display:inline-flex;align-items:center;gap:9px;background:var(--blue);color:#fff;text-decoration:none;padding:13px 24px;border-radius:999px;font-weight:700}
+  .cta.alt{background:transparent;color:var(--blue);border:1.5px solid var(--blue);margin-inline-end:10px}
+  .facts{display:flex;gap:26px;flex-wrap:wrap;margin:34px 0 0;padding:0;list-style:none;font-size:.92rem;color:#4a5c66}
+  .facts b{display:block;font-size:1.3rem;color:var(--ink);font-variant-numeric:tabular-nums}
+  section{padding:60px 0}
+  h2{font-size:clamp(1.45rem,3.2vw,2rem);margin:0 0 10px}
+  .sub{color:#5b6d77;margin:0 0 30px}
+  .grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:20px}
+  .card{background:#fff;border:1px solid var(--line);border-radius:18px;padding:22px}
+  .card h3{margin:0 0 8px;font-size:1.08rem;color:var(--blue)}
+  .card p{margin:0;color:#42545e;font-size:.96rem}
+  .card ul{margin:10px 0 0;padding-inline-start:18px;color:#42545e;font-size:.94rem}
+  .split{display:grid;grid-template-columns:1fr 1fr;gap:28px;align-items:start}
+  .box{background:#fff;border:1px solid var(--line);border-radius:18px;padding:24px}
+  .hours{list-style:none;margin:0;padding:0}
+  .hours li{display:flex;justify-content:space-between;padding:8px 0;border-bottom:1px dashed var(--line);font-size:.96rem}
+  .hours li:last-child{border:0}
+  .hours b{font-variant-numeric:tabular-nums}
+  .note{font-size:.88rem;color:#61737d;margin-top:12px}
+  iframe{width:100%;height:220px;border:0;border-radius:14px;display:block}
+  footer{padding:32px 0 58px;border-top:1px solid var(--line);color:#61737d;font-size:.9rem}
+  footer a{color:var(--blue)}
+  @media(max-width:760px){.split{grid-template-columns:1fr}header.hero{padding:78px 0 48px}}
+</style>
+<script>
+/* حماية النماذج التجريبية: مفيش أي زرار يفتح واتساب أو يتصل برقم حقيقي */
+(function () {
+  var MSG = 'ده نموذج تجريبي — الزرار شكله شغال بس مفيش أي رسالة بتتبعت. الموقع الحقيقي هو اللي بيتوصل بواتساب صاحب النشاط.';
+  var BAD = /wa\.me|whatsapp\.com|^tel:|^#demo/i;
+  function toast() {
+    var d = document.getElementById('demo-guard-toast');
+    if (!d) {
+      d = document.createElement('div');
+      d.id = 'demo-guard-toast';
+      d.setAttribute('dir', 'rtl');
+      d.style.cssText = 'position:fixed;inset-inline:12px;bottom:16px;margin:auto;max-width:460px;z-index:99999;background:#0b1b33;color:#fff;padding:14px 18px;border-radius:14px;font:600 15px/1.7 system-ui,sans-serif;text-align:center;box-shadow:0 12px 34px rgba(0,0,0,.3)';
+      document.body.appendChild(d);
+    }
+    d.textContent = MSG;
+    d.style.display = 'block';
+    clearTimeout(window.__demoGuardT);
+    window.__demoGuardT = setTimeout(function () { d.style.display = 'none'; }, 4600);
+  }
+  var realOpen = window.open;
+  window.open = function (u) {
+    if (u && BAD.test(String(u))) { toast(); return null; }
+    return realOpen.apply(window, arguments);
+  };
+  document.addEventListener('click', function (e) {
+    var a = e.target && e.target.closest ? e.target.closest('a[href]') : null;
+    if (!a) return;
+    var h = a.getAttribute('href') || '';
+    if (BAD.test(h)) { e.preventDefault(); e.stopPropagation(); toast(); }
+  }, true);
+  document.addEventListener('submit', function (e) { e.preventDefault(); toast(); }, true);
+  window.addEventListener('DOMContentLoaded', function () {
+    var bar = document.createElement('div');
+    bar.setAttribute('dir', 'rtl');
+    bar.style.cssText = 'position:sticky;top:0;z-index:9999;background:#0b1b33;color:#fff;font:600 13px/1.6 system-ui,sans-serif;padding:8px 14px;text-align:center';
+    bar.textContent = 'نموذج تجريبي من Novera — ده مثال لموقع ممكن نعمله، مش نشاط حقيقي.';
+    document.body.insertBefore(bar, document.body.firstChild);
+  });
+})();
+</script>
+</head>
+<body>
+<span class="demo-badge">نموذج تجريبي · Novera</span>
+
+<header class="hero">
+  <div class="wrap">
+    <p class="eyebrow">عيادة الشفا · الزقازيق</p>
+    <h1>أسنانك تستاهل<br /><span>موعد في نفس الأسبوع</span></h1>
+    <p class="lead">حشو وعلاج عصب، تقويم، وتنظيف وتبييض. بنشرحلك اللي محتاجه قبل ما نبدأ، والموعد بيتم على واتساب في دقيقة.</p>
+    <a class="cta" href="#demo-wa?text=%D8%B9%D8%A7%D9%8A%D8%B2%20%D8%A3%D8%AD%D8%AC%D8%B2%20%D9%85%D9%88%D8%B9%D8%AF%20%D9%81%D9%8A%20%D8%B9%D9%8A%D8%A7%D8%AF%D8%A9%20%D8%A7%D9%84%D8%B4%D9%81%D8%A7" target="_blank" rel="noopener">احجز موعد على واتساب</a>
+    <a class="cta alt" href="#services">الخدمات</a>
+    <ul class="facts">
+      <li><b>٤</b>أطباء</li>
+      <li><b>٦</b>أيام في الأسبوع</li>
+      <li><b>٢</b>غرفة تعقيم</li>
+    </ul>
+  </div>
+</header>
+
+<section id="services">
+  <div class="wrap">
+    <h2>بنعمل إيه</h2>
+    <p class="sub">كل خدمة مكتوب فيها الخطوات، عشان تعرف إنت داخل على إيه.</p>
+    <div class="grid">
+      <div class="card">
+        <h3>حشو وعلاج عصب</h3>
+        <p>بنبدأ بأشعة وتشخيص مكتوب، وبعدها بنقولك الخيارات: حشو عادي أو علاج عصب.</p>
+        <ul><li>جلسة تشخيص وأشعة</li><li>تخدير موضعي</li><li>متابعة بعد أسبوع</li></ul>
+      </div>
+      <div class="card">
+        <h3>تقويم أسنان</h3>
+        <p>تقويم معدني أو شفاف، بخطة مكتوبة ومدة واضحة من أول زيارة.</p>
+        <ul><li>أشعة ومقاسات</li><li>خطة العلاج والمدة</li><li>زيارة كل ٤ أسابيع</li></ul>
+      </div>
+      <div class="card">
+        <h3>تنظيف وتبييض</h3>
+        <p>جلسة تنظيف بـ ٣ مراحل، وتبييض في العيادة أو في البيت بجهاز مخصص.</p>
+        <ul><li>إزالة الجير</li><li>تلميع</li><li>تعليمات العناية</li></ul>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section style="background:#fff;border-top:1px solid var(--line);border-bottom:1px solid var(--line)">
+  <div class="wrap split">
+    <div>
+      <h2>المواعيد والحجز</h2>
+      <p class="sub">بنستقبل مواعيد بالحجز فقط، عشان محدش يستنى.</p>
+      <div class="box">
+        <ul class="hours">
+          <li><span>السبت — الخميس</span><b>١١:٠٠ ص — ٩:٠٠ م</b></li>
+          <li><span>الجمعة</span><b>مقفول</b></li>
+        </ul>
+        <p class="note">الحالة المستعجلة (ألم شديد أو كسر) بنحاول نحطها في نفس اليوم.</p>
+        <a class="cta" style="margin-top:14px" href="#demo-wa?text=%D8%B9%D9%86%D8%AF%D9%8A%20%D8%A3%D9%84%D9%85%20%D9%88%D9%85%D8%AD%D8%AA%D8%A7%D8%AC%20%D9%85%D9%88%D8%B9%D8%AF%20%D8%A8%D8%B3%D8%B1%D8%B9%D8%A9" target="_blank" rel="noopener">حالة مستعجلة</a>
+      </div>
+    </div>
+    <div class="box" style="padding:0;overflow:hidden">
+      <iframe title="خريطة العيادة" loading="lazy" src="https://www.openstreetmap.org/export/embed.html?bbox=31.47%2C30.56%2C31.53%2C30.60&amp;layer=mapnik&amp;marker=30.58%2C31.50"></iframe>
+      <div style="padding:16px 20px">
+        <p class="note" style="margin:0">شارع الجيش، فوق صيدلية النور، الدور التاني — الزقازيق.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <div class="wrap">موقع تجريبي من <a href="../../">Novera</a> — عيادة الشفا مش عيادة حقيقية، والمواعيد للتوضيح بس.</div>
+</footer>
+</body>
+</html>

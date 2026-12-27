@@ -1,0 +1,156 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>مطعم النيل | أكل بيتي على النيل</title>
+<meta name="description" content="مطعم النيل: أكل مصري بيتي، فطار ومشويات، جلسة على النيل. اطلب على واتساب." />
+<meta name="robots" content="noindex, follow" />
+<link rel="icon" href="../../favicon.svg" type="image/svg+xml" />
+<style>
+  :root{--ink:#14251f;--sand:#f6efe2;--olive:#2f5d46;--gold:#c98a2e;--line:rgba(20,37,31,.12)}
+  *{box-sizing:border-box}
+  body{margin:0;background:var(--sand);color:var(--ink);font-family:"Segoe UI",Tahoma,system-ui,sans-serif;line-height:1.7}
+  a{color:inherit}
+  .wrap{max-width:1040px;margin:0 auto;padding:0 22px}
+  .demo-badge{position:fixed;top:14px;right:14px;z-index:9;background:#0B1B33;color:#FFFFFF;font-size:.78rem;padding:7px 13px;border-radius:999px;opacity:.92}
+  header.hero{padding:90px 0 70px;background:radial-gradient(900px 380px at 80% -10%, rgba(201,138,46,.22), transparent 60%),linear-gradient(180deg,#fbf6ec,#f1e7d5)}
+  .eyebrow{font-size:.8rem;letter-spacing:.16em;color:var(--olive);margin:0 0 14px}
+  h1{font-size:clamp(2.1rem,6vw,3.6rem);line-height:1.15;margin:0 0 18px;font-weight:800}
+  h1 span{color:var(--olive)}
+  .lead{font-size:1.06rem;max-width:46ch;margin:0 0 26px;color:#3d4b45}
+  .cta{display:inline-flex;align-items:center;gap:9px;background:var(--olive);color:#fff;text-decoration:none;padding:13px 24px;border-radius:999px;font-weight:700}
+  .cta.alt{background:transparent;color:var(--olive);border:1.5px solid var(--olive);margin-right:10px}
+  section{padding:64px 0}
+  h2{font-size:clamp(1.5rem,3.4vw,2.1rem);margin:0 0 8px}
+  .sub{color:#5b6a63;margin:0 0 34px}
+  .menu-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:22px}
+  .menu-card{background:#fff;border:1px solid var(--line);border-radius:20px;padding:22px}
+  .menu-card h3{margin:0 0 14px;font-size:1.12rem;color:var(--olive)}
+  .item{display:flex;justify-content:space-between;gap:14px;padding:9px 0;border-bottom:1px dashed var(--line);font-size:.98rem}
+  .item:last-child{border:0}
+  .item b{color:var(--gold);font-variant-numeric:tabular-nums;white-space:nowrap}
+  .split{display:grid;grid-template-columns:1.1fr .9fr;gap:30px;align-items:start}
+  .box{background:#fff;border:1px solid var(--line);border-radius:20px;padding:24px}
+  .hours{list-style:none;margin:0;padding:0}
+  .hours li{display:flex;justify-content:space-between;padding:8px 0;border-bottom:1px dashed var(--line);font-size:.97rem}
+  .hours li:last-child{border:0}
+  .hours b{font-variant-numeric:tabular-nums}
+  .addr{color:#3d4b45;margin:0 0 14px}
+  iframe{width:100%;height:230px;border:0;border-radius:16px;display:block}
+  footer{padding:34px 0 60px;border-top:1px solid var(--line);color:#5b6a63;font-size:.9rem}
+  footer a{color:var(--olive)}
+  @media(max-width:760px){.split{grid-template-columns:1fr}header.hero{padding:76px 0 52px}}
+</style>
+<script>
+/* حماية النماذج التجريبية: مفيش أي زرار يفتح واتساب أو يتصل برقم حقيقي */
+(function () {
+  var MSG = 'ده نموذج تجريبي — الزرار شكله شغال بس مفيش أي رسالة بتتبعت. الموقع الحقيقي هو اللي بيتوصل بواتساب صاحب النشاط.';
+  var BAD = /wa\.me|whatsapp\.com|^tel:|^#demo/i;
+  function toast() {
+    var d = document.getElementById('demo-guard-toast');
+    if (!d) {
+      d = document.createElement('div');
+      d.id = 'demo-guard-toast';
+      d.setAttribute('dir', 'rtl');
+      d.style.cssText = 'position:fixed;inset-inline:12px;bottom:16px;margin:auto;max-width:460px;z-index:99999;background:#0b1b33;color:#fff;padding:14px 18px;border-radius:14px;font:600 15px/1.7 system-ui,sans-serif;text-align:center;box-shadow:0 12px 34px rgba(0,0,0,.3)';
+      document.body.appendChild(d);
+    }
+    d.textContent = MSG;
+    d.style.display = 'block';
+    clearTimeout(window.__demoGuardT);
+    window.__demoGuardT = setTimeout(function () { d.style.display = 'none'; }, 4600);
+  }
+  var realOpen = window.open;
+  window.open = function (u) {
+    if (u && BAD.test(String(u))) { toast(); return null; }
+    return realOpen.apply(window, arguments);
+  };
+  document.addEventListener('click', function (e) {
+    var a = e.target && e.target.closest ? e.target.closest('a[href]') : null;
+    if (!a) return;
+    var h = a.getAttribute('href') || '';
+    if (BAD.test(h)) { e.preventDefault(); e.stopPropagation(); toast(); }
+  }, true);
+  document.addEventListener('submit', function (e) { e.preventDefault(); toast(); }, true);
+  window.addEventListener('DOMContentLoaded', function () {
+    var bar = document.createElement('div');
+    bar.setAttribute('dir', 'rtl');
+    bar.style.cssText = 'position:sticky;top:0;z-index:9999;background:#0b1b33;color:#fff;font:600 13px/1.6 system-ui,sans-serif;padding:8px 14px;text-align:center';
+    bar.textContent = 'نموذج تجريبي من Novera — ده مثال لموقع ممكن نعمله، مش نشاط حقيقي.';
+    document.body.insertBefore(bar, document.body.firstChild);
+  });
+})();
+</script>
+</head>
+<body>
+<span class="demo-badge">نموذج تجريبي · Novera</span>
+
+<header class="hero">
+  <div class="wrap">
+    <p class="eyebrow">مطعم النيل · المنصورة</p>
+    <h1>أكل بيتي مصري<br /><span>على ضفة النيل</span></h1>
+    <p class="lead">فطار بلدي، مشويات على الفحم، وطواجن بتتعمل على الطلب. جلسة هادية على النيل، وتقدر تطلب توصيل على واتساب.</p>
+    <a class="cta" href="#demo-wa?text=%D8%B9%D8%A7%D9%8A%D8%B2%20%D8%A3%D8%B7%D9%84%D8%A8%20%D9%85%D9%86%20%D9%85%D8%B7%D8%B9%D9%85%20%D8%A7%D9%84%D9%86%D9%8A%D9%84" target="_blank" rel="noopener">اطلب على واتساب</a>
+    <a class="cta alt" href="#menu">شوف المنيو</a>
+  </div>
+</header>
+
+<section id="menu">
+  <div class="wrap">
+    <h2>المنيو</h2>
+    <p class="sub">أسعار النموذج التجريبي، مش أسعار حقيقية.</p>
+    <div class="menu-grid">
+      <div class="menu-card">
+        <h3>فطار</h3>
+        <div class="item"><span>فول مدمس بالزيت الحار</span><b>35 ج</b></div>
+        <div class="item"><span>طعمية (٤ قطع)</span><b>25 ج</b></div>
+        <div class="item"><span>بيض بالبسطرمة</span><b>45 ج</b></div>
+        <div class="item"><span>جبنة قريش بالزيتون</span><b>40 ج</b></div>
+      </div>
+      <div class="menu-card">
+        <h3>مشويات</h3>
+        <div class="item"><span>كباب وكفتة (ربع كيلو)</span><b>180 ج</b></div>
+        <div class="item"><span>فراخ مشوية (نص)</span><b>150 ج</b></div>
+        <div class="item"><span>ريش ضاني</span><b>230 ج</b></div>
+        <div class="item"><span>حمام محشي</span><b>200 ج</b></div>
+      </div>
+      <div class="menu-card">
+        <h3>طواجن وأرز</h3>
+        <div class="item"><span>طاجن بامية باللحمة</span><b>140 ج</b></div>
+        <div class="item"><span>طاجن كوارع</span><b>160 ج</b></div>
+        <div class="item"><span>أرز معمر</span><b>70 ج</b></div>
+        <div class="item"><span>ملوخية بالفراخ</span><b>120 ج</b></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section style="background:#fff;border-top:1px solid var(--line);border-bottom:1px solid var(--line)">
+  <div class="wrap split">
+    <div>
+      <h2>المواعيد والموقع</h2>
+      <p class="sub">بنفتح كل يوم ما عدا الاثنين.</p>
+      <div class="box">
+        <ul class="hours">
+          <li><span>السبت — الخميس</span><b>٩:٠٠ ص — ١٢:٠٠ ص</b></li>
+          <li><span>الجمعة</span><b>١:٠٠ م — ١:٠٠ ص</b></li>
+          <li><span>الاثنين</span><b>مقفول</b></li>
+        </ul>
+      </div>
+      <div class="box" style="margin-top:18px">
+        <p class="addr">كورنيش النيل، أمام حديقة شجرة الدر، المنصورة.</p>
+        <a class="cta" href="#demo-wa?text=%D8%B9%D8%A7%D9%8A%D8%B2%20%D8%A3%D8%AD%D8%AC%D8%B2%20%D8%AA%D8%B1%D8%A7%D8%A8%D9%8A%D8%B2%D8%A9" target="_blank" rel="noopener">احجز ترابيزة على واتساب</a>
+      </div>
+    </div>
+    <div class="box" style="padding:0;overflow:hidden">
+      <iframe title="خريطة الموقع" loading="lazy" src="https://www.openstreetmap.org/export/embed.html?bbox=31.35%2C31.03%2C31.40%2C31.06&amp;layer=mapnik&amp;marker=31.045%2C31.375"></iframe>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <div class="wrap">موقع تجريبي من <a href="../../">Novera</a> — مش مطعم حقيقي، والأسعار والمواعيد للتوضيح بس.</div>
+</footer>
+</body>
+</html>

@@ -1,0 +1,176 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>جيم الزقازيق | تمرين، حديد، وكارديو</title>
+<meta name="description" content="جيم الزقازيق: صالات حديد وكارديو، كلاسات، وجدول أسبوعي. سجّل بياناتك وانضم." />
+<meta name="robots" content="noindex, follow" />
+<link rel="icon" href="../../favicon.svg" type="image/svg+xml" />
+<style>
+  :root{--bg:#0b0d10;--panel:#14181d;--lime:#c7f94a;--dim:#9aa4ae;--line:rgba(255,255,255,.09)}
+  *{box-sizing:border-box}
+  body{margin:0;background:var(--bg);color:#f2f5f7;font-family:"Segoe UI",Tahoma,system-ui,sans-serif;line-height:1.7}
+  a{color:inherit}
+  .wrap{max-width:1060px;margin:0 auto;padding:0 22px}
+  .demo-badge{position:fixed;top:14px;right:14px;z-index:9;background:var(--lime);color:#0b0d10;font-size:.78rem;font-weight:700;padding:7px 13px;border-radius:999px}
+  header.hero{padding:96px 0 74px;background:radial-gradient(800px 400px at 15% 0%, rgba(199,249,74,.16), transparent 60%)}
+  .eyebrow{font-size:.78rem;letter-spacing:.18em;color:var(--lime);margin:0 0 14px}
+  h1{font-size:clamp(2.2rem,6.4vw,4rem);line-height:1.05;margin:0 0 18px;font-weight:900;letter-spacing:-.01em}
+  h1 em{font-style:normal;color:var(--lime)}
+  .lead{color:var(--dim);max-width:48ch;margin:0 0 28px;font-size:1.05rem}
+  .cta{display:inline-flex;background:var(--lime);color:#0b0d10;text-decoration:none;padding:14px 26px;border-radius:999px;font-weight:800}
+  .cta.alt{background:transparent;color:#f2f5f7;border:1.5px solid var(--line);margin-right:10px}
+  .stats{display:flex;gap:34px;flex-wrap:wrap;margin-top:44px;padding-top:26px;border-top:1px solid var(--line)}
+  .stats div b{display:block;font-size:1.5rem;color:var(--lime)}
+  .stats div span{color:var(--dim);font-size:.86rem}
+  section{padding:66px 0;border-top:1px solid var(--line)}
+  h2{font-size:clamp(1.5rem,3.4vw,2.1rem);margin:0 0 8px}
+  .sub{color:var(--dim);margin:0 0 32px}
+  .grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:18px}
+  .card{background:var(--panel);border:1px solid var(--line);border-radius:18px;padding:22px}
+  .card h3{margin:0 0 8px;font-size:1.1rem}
+  .card p{margin:0;color:var(--dim);font-size:.95rem}
+  table{width:100%;border-collapse:collapse;font-size:.96rem;background:var(--panel);border-radius:18px;overflow:hidden}
+  th,td{padding:13px 16px;text-align:right;border-bottom:1px solid var(--line)}
+  th{background:rgba(199,249,74,.08);color:var(--lime);font-size:.84rem}
+  tr:last-child td{border-bottom:0}
+  form{background:var(--panel);border:1px solid var(--line);border-radius:18px;padding:24px;display:grid;gap:14px;max-width:520px}
+  label{font-size:.86rem;color:var(--dim)}
+  input,select{width:100%;margin-top:6px;padding:12px 14px;border-radius:12px;border:1px solid var(--line);background:#0e1216;color:#f2f5f7;font:inherit}
+  button{margin-top:6px;padding:14px;border:0;border-radius:999px;background:var(--lime);color:#0b0d10;font-weight:800;font-size:1rem;cursor:pointer}
+  .note{color:var(--dim);font-size:.85rem;margin:0}
+  footer{padding:34px 0 60px;color:var(--dim);font-size:.9rem;border-top:1px solid var(--line)}
+  footer a{color:var(--lime)}
+  @media(max-width:760px){.stats{gap:22px}}
+</style>
+<script>
+/* حماية النماذج التجريبية: مفيش أي زرار يفتح واتساب أو يتصل برقم حقيقي */
+(function () {
+  var MSG = 'ده نموذج تجريبي — الزرار شكله شغال بس مفيش أي رسالة بتتبعت. الموقع الحقيقي هو اللي بيتوصل بواتساب صاحب النشاط.';
+  var BAD = /wa\.me|whatsapp\.com|^tel:|^#demo/i;
+  function toast() {
+    var d = document.getElementById('demo-guard-toast');
+    if (!d) {
+      d = document.createElement('div');
+      d.id = 'demo-guard-toast';
+      d.setAttribute('dir', 'rtl');
+      d.style.cssText = 'position:fixed;inset-inline:12px;bottom:16px;margin:auto;max-width:460px;z-index:99999;background:#0b1b33;color:#fff;padding:14px 18px;border-radius:14px;font:600 15px/1.7 system-ui,sans-serif;text-align:center;box-shadow:0 12px 34px rgba(0,0,0,.3)';
+      document.body.appendChild(d);
+    }
+    d.textContent = MSG;
+    d.style.display = 'block';
+    clearTimeout(window.__demoGuardT);
+    window.__demoGuardT = setTimeout(function () { d.style.display = 'none'; }, 4600);
+  }
+  var realOpen = window.open;
+  window.open = function (u) {
+    if (u && BAD.test(String(u))) { toast(); return null; }
+    return realOpen.apply(window, arguments);
+  };
+  document.addEventListener('click', function (e) {
+    var a = e.target && e.target.closest ? e.target.closest('a[href]') : null;
+    if (!a) return;
+    var h = a.getAttribute('href') || '';
+    if (BAD.test(h)) { e.preventDefault(); e.stopPropagation(); toast(); }
+  }, true);
+  document.addEventListener('submit', function (e) { e.preventDefault(); toast(); }, true);
+  window.addEventListener('DOMContentLoaded', function () {
+    var bar = document.createElement('div');
+    bar.setAttribute('dir', 'rtl');
+    bar.style.cssText = 'position:sticky;top:0;z-index:9999;background:#0b1b33;color:#fff;font:600 13px/1.6 system-ui,sans-serif;padding:8px 14px;text-align:center';
+    bar.textContent = 'نموذج تجريبي من Novera — ده مثال لموقع ممكن نعمله، مش نشاط حقيقي.';
+    document.body.insertBefore(bar, document.body.firstChild);
+  });
+})();
+</script>
+</head>
+<body>
+<span class="demo-badge">نموذج تجريبي · Novera</span>
+
+<header class="hero">
+  <div class="wrap">
+    <p class="eyebrow">جيم الزقازيق · الزقازيق</p>
+    <h1>حديد، كارديو،<br /><em>وخطة بتتغيّر معاك</em></h1>
+    <p class="lead">صالة حديد كاملة، منطقة كارديو، وكلاسات جماعية طول الأسبوع. مدرب معاك أول شهر، ومتابعة وزن كل أسبوعين.</p>
+    <a class="cta" href="#join">احجز تمرين تجريبي</a>
+    <a class="cta alt" href="#schedule">شوف الجدول</a>
+    <div class="stats">
+      <div><b>٦ ص — ١٢ م</b><span>مواعيد العمل</span></div>
+      <div><b>+٣٠</b><span>جهاز ومعدة</span></div>
+      <div><b>٨</b><span>كلاسات أسبوعيًا</span></div>
+    </div>
+  </div>
+</header>
+
+<section>
+  <div class="wrap">
+    <h2>الكلاسات</h2>
+    <p class="sub">كل كلاس ٤٥ دقيقة، ومجموعات صغيرة.</p>
+    <div class="grid">
+      <div class="card"><h3>حديد للمبتدئين</h3><p>أساسيات الرفع الصح، وتصحيح الوضع، وبرنامج أول ٤ أسابيع.</p></div>
+      <div class="card"><h3>كارديو وحرق</h3><p>تريد ميل وهيت، مع متابعة نبض، مناسب لكل المستويات.</p></div>
+      <div class="card"><h3>بوكسينج</h3><p>تدريب على الكيس، حركة قدم، وتمارين تنفس.</p></div>
+      <div class="card"><h3>إطالة وتأهيل</h3><p>جلسات إطالة وتقوية للعضلات الصغيرة، لتقليل الإصابات.</p></div>
+    </div>
+  </div>
+</section>
+
+<section id="schedule">
+  <div class="wrap">
+    <h2>الجدول الأسبوعي</h2>
+    <p class="sub">الجدول ده للتوضيح في النموذج التجريبي.</p>
+    <table>
+      <thead><tr><th>اليوم</th><th>٦:٠٠ م</th><th>٧:٣٠ م</th><th>٩:٠٠ م</th></tr></thead>
+      <tbody>
+        <tr><td>السبت</td><td>حديد للمبتدئين</td><td>كارديو وحرق</td><td>بوكسينج</td></tr>
+        <tr><td>الأحد</td><td>إطالة وتأهيل</td><td>حديد للمبتدئين</td><td>كارديو وحرق</td></tr>
+        <tr><td>الثلاثاء</td><td>كارديو وحرق</td><td>بوكسينج</td><td>حديد للمبتدئين</td></tr>
+        <tr><td>الأربعاء</td><td>بوكسينج</td><td>إطالة وتأهيل</td><td>كارديو وحرق</td></tr>
+        <tr><td>الخميس</td><td>حديد للمبتدئين</td><td>كارديو وحرق</td><td>بوكسينج</td></tr>
+      </tbody>
+    </table>
+  </div>
+</section>
+
+<section id="join">
+  <div class="wrap">
+    <h2>انضم</h2>
+    <p class="sub">اكتب بياناتك وهنبعتلك على واتساب بمواعيد التمرين التجريبي.</p>
+    <form id="joinForm">
+      <label>الاسم
+        <input id="name" required placeholder="اسمك" />
+      </label>
+      <label>رقم الموبايل
+        <input id="phone" required inputmode="tel" placeholder="01xxxxxxxxx" />
+      </label>
+      <label>هدفك
+        <select id="goal">
+          <option>تخسيس</option>
+          <option>تضخيم</option>
+          <option>لياقة عامة</option>
+          <option>تأهيل بعد إصابة</option>
+        </select>
+      </label>
+      <button type="submit">ابعت على واتساب</button>
+      <p class="note">النموذج ده تجريبي، مش مربوط بقاعدة بيانات.</p>
+    </form>
+  </div>
+</section>
+
+<footer>
+  <div class="wrap">موقع تجريبي من <a href="../../">Novera</a> — مش جيم حقيقي، والبيانات بتتبعت على واتساب بس.</div>
+</footer>
+
+<script>
+  document.getElementById('joinForm').addEventListener('submit', function (e) {
+    e.preventDefault()
+    var name = document.getElementById('name').value.trim()
+    var phone = document.getElementById('phone').value.trim()
+    var goal = document.getElementById('goal').value
+    var text = 'أهلاً، أنا ' + name + '، رقمي ' + phone + '، وهدفي ' + goal + '. عايز أحجز تمرين تجريبي.'
+    window.open('#demo-wa?text=' + encodeURIComponent(text), '_blank', 'noopener')
+  })
+</script>
+</body>
+</html>
